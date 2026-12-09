@@ -9,6 +9,8 @@
 
 ### Unreleased
 
+* Add European Portuguese translations ([PR #979 @VictorGabriel7Dev])
+
 ### Version 3.12
 
 * Add Brazilian Portuguese translations ([PR #974 @VictorGabriel7Dev])
@@ -1404,3 +1406,4 @@ Non-user-facing changes:
 [PR #965 @chenxiaolong]: https://github.com/chenxiaolong/BCR/pull/965
 [PR #974 @VictorGabriel7Dev]: https://github.com/chenxiaolong/BCR/pull/974
 [PR #975 @chenxiaolong]: https://github.com/chenxiaolong/BCR/pull/975
+[PR #979 @VictorGabriel7Dev]: https://github.com/chenxiaolong/BCR/pull/979
